@@ -2,6 +2,9 @@
 
 I'm a full-stack developer. I build websites and web tools with Next.js, React and TypeScript, and I do SEO for client websites.
 
+**Email:** [sarfarazullahkoyani@gmail.com](mailto:sarfarazullahkoyani@gmail.com)<br>
+**WhatsApp:** [+92 311 1844479](https://wa.me/923111844479)
+
 ## Projects
 
 **[LovePDFtoWord](https://lovepdftoword.com)**<br>
